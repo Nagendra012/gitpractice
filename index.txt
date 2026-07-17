@@ -1,0 +1,13 @@
+Must know
+Git vs GitHub
+clone, status, add, commit, push, pull
+Branches and switching branches
+Merging branches
+Pull Requests (PRs)
+Merge conflicts and how to resolve them
+.gitignore
+git log and viewing history
+fetch vs pull
+revert vs reset (basic understanding)
+Forking a repository
+Basic collaboration workflow
